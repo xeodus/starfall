@@ -1,0 +1,32 @@
+[
+{
+  "directory": "/Users/fever_dreamer/Desktop/c++/lobbster/build",
+  "command": "/usr/bin/c++  -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -std=c++2b -arch arm64 -o CMakeFiles/chess.dir/src/main.cpp.o -c /Users/fever_dreamer/Desktop/c++/lobbster/src/main.cpp",
+  "file": "/Users/fever_dreamer/Desktop/c++/lobbster/src/main.cpp",
+  "output": "CMakeFiles/chess.dir/src/main.cpp.o"
+},
+{
+  "directory": "/Users/fever_dreamer/Desktop/c++/lobbster/build",
+  "command": "/usr/bin/c++  -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -std=c++2b -arch arm64 -o CMakeFiles/chess.dir/src/board.cpp.o -c /Users/fever_dreamer/Desktop/c++/lobbster/src/board.cpp",
+  "file": "/Users/fever_dreamer/Desktop/c++/lobbster/src/board.cpp",
+  "output": "CMakeFiles/chess.dir/src/board.cpp.o"
+},
+{
+  "directory": "/Users/fever_dreamer/Desktop/c++/lobbster/build",
+  "command": "/usr/bin/c++  -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -std=c++2b -arch arm64 -o CMakeFiles/chess.dir/src/move.cpp.o -c /Users/fever_dreamer/Desktop/c++/lobbster/src/move.cpp",
+  "file": "/Users/fever_dreamer/Desktop/c++/lobbster/src/move.cpp",
+  "output": "CMakeFiles/chess.dir/src/move.cpp.o"
+},
+{
+  "directory": "/Users/fever_dreamer/Desktop/c++/lobbster/build",
+  "command": "/usr/bin/c++  -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -std=c++2b -arch arm64 -o CMakeFiles/chess.dir/src/attack.cpp.o -c /Users/fever_dreamer/Desktop/c++/lobbster/src/attack.cpp",
+  "file": "/Users/fever_dreamer/Desktop/c++/lobbster/src/attack.cpp",
+  "output": "CMakeFiles/chess.dir/src/attack.cpp.o"
+},
+{
+  "directory": "/Users/fever_dreamer/Desktop/c++/lobbster/build",
+  "command": "/usr/bin/c++  -iframework /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk/System/Library/Frameworks -std=c++2b -arch arm64 -o CMakeFiles/chess.dir/src/eval.cpp.o -c /Users/fever_dreamer/Desktop/c++/lobbster/src/eval.cpp",
+  "file": "/Users/fever_dreamer/Desktop/c++/lobbster/src/eval.cpp",
+  "output": "CMakeFiles/chess.dir/src/eval.cpp.o"
+}
+]
